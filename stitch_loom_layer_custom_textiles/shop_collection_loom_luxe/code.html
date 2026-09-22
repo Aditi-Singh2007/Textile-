@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Loom &amp; Luxe - Product Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#474747",
+                    "surface-variant": "#e4e2dd",
+                    "secondary": "#6b5c4c",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#524436",
+                    "secondary-container": "#f4dfcb",
+                    "on-surface-variant": "#444748",
+                    "inverse-on-surface": "#f2f1ec",
+                    "on-secondary-container": "#716252",
+                    "outline": "#747878",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#0e2006",
+                    "surface-container-low": "#f5f3ee",
+                    "tertiary-container": "#1f3216",
+                    "on-tertiary-fixed-variant": "#384c2d",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container-high": "#eae8e3",
+                    "tertiary-fixed-dim": "#b6cea5",
+                    "primary-fixed": "#e4e2e1",
+                    "tertiary-fixed": "#d2eac0",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#0b1d04",
+                    "on-background": "#1b1c19",
+                    "on-surface": "#1b1c19",
+                    "on-primary-fixed": "#1b1c1c",
+                    "secondary-fixed": "#f4dfcb",
+                    "primary": "#181919",
+                    "surface": "#fbf9f4",
+                    "background": "#fbf9f4",
+                    "primary-container": "#2d2d2d",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "surface-dim": "#dbdad5",
+                    "on-secondary-fixed": "#241a0e",
+                    "surface-tint": "#5f5e5e",
+                    "inverse-surface": "#30312e",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#959494",
+                    "secondary-fixed-dim": "#d7c3b0",
+                    "on-tertiary-container": "#859b76",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-bright": "#fbf9f4",
+                    "inverse-primary": "#c8c6c6",
+                    "surface-container": "#f0eee9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "bolt": "80px",
+                    "stitch": "8px",
+                    "thread": "4px",
+                    "layer": "48px",
+                    "fold": "24px",
+                    "weave": "16px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "Montserrat"
+                    ],
+                    "headline-sm": [
+                            "Playfair Display"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "label-sm": [
+                            "Montserrat"
+                    ],
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "body-md": [
+                            "Montserrat"
+                    ]
+            },
+            "fontSize": {
+                    "display-lg-mobile": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "64px",
+                            {
+                                    "lineHeight": "72px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+          },
+        }
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface border-b border-outline-variant/30 sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-bolt py-fold max-w-screen-2xl mx-auto">
+<!-- Brand -->
+<div class="font-display-lg text-headline-md tracking-tight text-primary dark:text-primary-fixed-dim">
+                Loom &amp; Luxe
+            </div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex gap-weave">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:opacity-80 transition-all duration-300" href="#">Bedsheets</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:opacity-80 transition-all duration-300" href="#">Curtains</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:opacity-80 transition-all duration-300" href="#">Rugs</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:opacity-80 transition-all duration-300" href="#">Customization</a>
+<a class="font-label-sm text-label-sm text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-thread hover:opacity-80 transition-all duration-300" href="#">Collections</a>
+</div>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-weave text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined hover:opacity-80 transition-all duration-300 cursor-pointer" style="font-variation-settings: 'FILL' 0;">favorite</span>
+<span class="material-symbols-outlined hover:opacity-80 transition-all duration-300 cursor-pointer" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="material-symbols-outlined hover:opacity-80 transition-all duration-300 cursor-pointer" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow max-w-screen-2xl mx-auto w-full px-bolt py-layer flex flex-col md:flex-row gap-bolt">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 flex-shrink-0 flex flex-col gap-fold">
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-weave">Filters</h3>
+<!-- Category Filter -->
+<div class="mb-fold">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-stitch">Category</h4>
+<ul class="space-y-stitch">
+<li><label class="flex items-center gap-stitch cursor-pointer"><input checked="" class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>All Collections</span></label></li>
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Spring Awakening</span></label></li>
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Heritage Classics</span></label></li>
+</ul>
+</div>
+<!-- Fabric Filter -->
+<div class="mb-fold">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-stitch">Fabric</h4>
+<ul class="space-y-stitch">
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Cotton</span></label></li>
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Linen</span></label></li>
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Velvet</span></label></li>
+<li><label class="flex items-center gap-stitch cursor-pointer"><input class="form-checkbox text-primary rounded-sm border-outline-variant focus:ring-primary" type="checkbox"/> <span>Jacquard</span></label></li>
+</ul>
+</div>
+</div>
+</aside>
+<!-- Product Grid Area -->
+<section class="flex-grow">
+<!-- Top Controls -->
+<div class="flex justify-between items-center mb-layer">
+<div class="text-on-surface-variant font-label-sm text-label-sm">
+                    Showing 12 of 48 items
+                </div>
+<div>
+<select class="form-select bg-surface border-b border-outline-variant py-stitch pl-0 pr-weave focus:ring-0 focus:border-primary cursor-pointer font-label-sm text-label-sm">
+<option>Sort by Popularity</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Top Rated</option>
+</select>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-weave">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container-low rounded-lg overflow-hidden aspect-[4/5] mb-weave shadow-[0_4px_20px_rgba(24,25,25,0.04)] group-hover:-translate-y-1 group-hover:shadow-[0_8px_30px_rgba(24,25,25,0.08)] transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="A meticulously styled flat lay of a folded, premium Egyptian cotton bedsheet set in a soft off-white hue. The fabric texture is crisp yet inviting, catching subtle light from a nearby window. The setting is a minimalist, airy bedroom interior with quiet luxury aesthetics. Soft, diffused natural lighting enhances the weave details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTBEPZsJEkT5JZWsSR88rUkpB1Z5T-MJXzCyJuDG23eak6b4zSdLKOm3FiuxKNSGSyW_xigHZENb-EhSSTrvqKVm3qXV7LmHqyvvdBKxO7irM4kx97cdM-6obFPH0MiMf3QWMmQR7CBeyMlxCC-nr-4bK_w9QuQHOCSEGyIPur-hYOrS4KICc_wRQvNGDqUA1T8fl911NyuH9im4wTvJXGVLk8c2DvhBeKoOTlOrM0yHL85bLBsURG"/>
+<div class="absolute top-stitch right-stitch bg-[#dca98b] text-on-tertiary px-stitch py-1 rounded-full font-label-sm text-label-sm tracking-wider shadow-sm">600 TC</div>
+</div>
+<div class="flex flex-col gap-thread">
+<h5 class="font-headline-sm text-headline-sm text-primary">The Signature Cotton Set</h5>
+<p class="text-on-surface-variant text-sm">Egyptian Cotton</p>
+<div class="flex items-center gap-thread text-secondary mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="text-xs text-on-surface-variant ml-1">(124)</span>
+</div>
+<p class="font-label-sm text-label-sm mt-thread">$240.00</p>
+<div class="flex gap-stitch mt-stitch">
+<div class="w-4 h-4 rounded-full border-2 border-primary bg-[#f4f1ec]"></div>
+<div class="w-4 h-4 rounded-full border border-outline-variant bg-[#b5b1a8]"></div>
+<div class="w-4 h-4 rounded-full border border-outline-variant bg-[#6c7784]"></div>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container-low rounded-lg overflow-hidden aspect-[4/5] mb-weave shadow-[0_4px_20px_rgba(24,25,25,0.04)] group-hover:-translate-y-1 group-hover:shadow-[0_8px_30px_rgba(24,25,25,0.08)] transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="A draped swatch of luxurious Belgian linen in a muted sage green color, cascading elegantly over a simple wooden stool. The texture is organic and slubby, characteristic of high-end raw linen. The background is a soft, textured plaster wall in an earthy sand tone, emphasizing a quiet luxury, editorial aesthetic with directional natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsO7ZPbGWtowror5wiC_WP6ASEVBkq7kI4vxxC16KrJyIxCbs-p6B4NIHC75oxVARm2FVXKgRZmSa5YzvS66gql4esutW3s6PROgnPxsVrcVo3pEIDPxcBefc946lzBmKg5gjW8UntEGGDxuNIlNkAp7m3LdycTqL2bfKI4zQRXlFOe7wV27wPTTykSNKRH5unMwW0DaP1zJQ0bm9Eqn8KgvQR5NJ_CbKxNUEuWK3SrKendw6v8smc"/>
+</div>
+<div class="flex flex-col gap-thread">
+<h5 class="font-headline-sm text-headline-sm text-primary">Belgian Linen Throw</h5>
+<p class="text-on-surface-variant text-sm">Pure Linen</p>
+<div class="flex items-center gap-thread text-secondary mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs text-on-surface-variant ml-1">(89)</span>
+</div>
+<p class="font-label-sm text-label-sm mt-thread">$185.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative bg-surface-container-low rounded-lg overflow-hidden aspect-[4/5] mb-weave shadow-[0_4px_20px_rgba(24,25,25,0.04)] group-hover:-translate-y-1 group-hover:shadow-[0_8px_30px_rgba(24,25,25,0.08)] transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="A close-up macro shot of deeply textured, rich terracotta velvet fabric, showing the direction of the pile and subtle variations in color from a soft side-light. The image focuses intensely on the tactile quality of the textile, fitting for a premium homeware brand. The overall mood is warm, sophisticated, and inviting, set against a dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD1QPTpQDPJ8pzzV6S8yXRtlgvZKf-qlfT00LxlDhBi4eDiGIz_hKm90-Y03MKbgYEKOKmKufldHQ7vIq2xfxztMF_vWcd-0ShPkzkxeKF_-nrtvKqbk8Oci65JPel7e5YOd1VCX-NudxvHYiUZfJp-EGQ3D1Phxw0Ar0SOBzLQuYwp9vkfAxRAiEAGHAHcLNE50rgEoZ_rmNcpgSVuBZ3FfernL1oIqW9bdNtHrYH3PLJ9VNCFccp"/>
+<div class="absolute inset-0 bg-[#d9c5b2] opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+</div>
+<div class="flex flex-col gap-thread">
+<h5 class="font-headline-sm text-headline-sm text-primary">Plush Velvet Cushion</h5>
+<p class="text-on-surface-variant text-sm">Cotton Velvet</p>
+<div class="flex items-center gap-thread text-secondary mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0;">star</span>
+<span class="text-xs text-on-surface-variant ml-1">(42)</span>
+</div>
+<p class="font-label-sm text-label-sm mt-thread">$95.00</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/20 full-width mt-bolt">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-weave px-bolt py-layer max-w-screen-2xl mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-weave">
+<div class="font-display-lg text-headline-sm text-primary dark:text-primary-fixed-dim">
+                    Loom &amp; Luxe
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Quiet luxury for the discerning home.
+                </p>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-auto">
+                    © 2024 Loom &amp; Luxe. Handcrafted Heritage.
+                </div>
+</div>
+<div class="flex flex-col gap-stitch">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Fabric Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Size Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Care Guide</a>
+</div>
+<div class="flex flex-col gap-stitch">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Bulk Orders</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Custom Quote</a>
+</div>
+<div class="flex flex-col gap-stitch">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">About Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>

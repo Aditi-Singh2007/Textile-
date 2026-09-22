@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Loom &amp; Luxe - Premium Home Textiles &amp; Customization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-variant": "#e4e2dd",
+                        "secondary": "#6b5c4c",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#524436",
+                        "secondary-container": "#f4dfcb",
+                        "on-surface-variant": "#444748",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-container": "#716252",
+                        "outline": "#747878",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#0e2006",
+                        "surface-container-low": "#f5f3ee",
+                        "tertiary-container": "#1f3216",
+                        "on-tertiary-fixed-variant": "#384c2d",
+                        "outline-variant": "#c4c7c7",
+                        "surface-container-high": "#eae8e3",
+                        "tertiary-fixed-dim": "#b6cea5",
+                        "primary-fixed": "#e4e2e1",
+                        "tertiary-fixed": "#d2eac0",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#0b1d04",
+                        "on-background": "#1b1c19",
+                        "on-surface": "#1b1c19",
+                        "on-primary-fixed": "#1b1c1c",
+                        "secondary-fixed": "#f4dfcb",
+                        "primary": "#181919",
+                        "surface": "#fbf9f4",
+                        "background": "#fbf9f4",
+                        "primary-container": "#2d2d2d",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#c8c6c6",
+                        "surface-dim": "#dbdad5",
+                        "on-secondary-fixed": "#241a0e",
+                        "surface-tint": "#5f5e5e",
+                        "inverse-surface": "#30312e",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#959494",
+                        "secondary-fixed-dim": "#d7c3b0",
+                        "on-tertiary-container": "#859b76",
+                        "surface-container-highest": "#e4e2dd",
+                        "surface-bright": "#fbf9f4",
+                        "inverse-primary": "#c8c6c6",
+                        "surface-container": "#f0eee9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "bolt": "80px",
+                        "stitch": "8px",
+                        "thread": "4px",
+                        "layer": "48px",
+                        "fold": "24px",
+                        "weave": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-sm": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 10px 30px -10px rgba(24, 25, 25, 0.04);
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px -10px rgba(24, 25, 25, 0.08);
+        }
+        .scrim {
+            background: linear-gradient(to top, rgba(24, 25, 25, 0.6) 0%, rgba(24, 25, 25, 0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface border-b border-outline-variant/30 sticky top-0 z-50 w-full transition-all duration-300">
+<div class="flex justify-between items-center w-full px-bolt py-fold max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-weave">
+<a class="font-display-lg text-headline-md tracking-tight text-primary" href="#">Loom &amp; Luxe</a>
+</div>
+<div class="hidden md:flex items-center gap-fold">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-label-sm text-label-sm" href="#">Bedsheets</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-label-sm text-label-sm" href="#">Curtains</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-label-sm text-label-sm" href="#">Rugs</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-label-sm text-label-sm" href="#">Customization</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-label-sm text-label-sm" href="#">Collections</a>
+</div>
+<div class="flex items-center gap-weave text-primary">
+<button class="hover:opacity-80 transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+<button class="hover:opacity-80 transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-[870px] w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover object-center" data-alt="A breathtaking, wide-angle interior photograph of a luxurious, sunlit bedroom. The focal point is a grand bed draped in immaculate, textured white and cream linens, showcasing premium craftsmanship. Soft, natural morning light pours in through large sheer curtains, casting gentle shadows across polished wooden floors. The aesthetic is 'Quiet Luxury'—minimalist, elegant, and timeless, utilizing a palette of soft whites, warm greys, and subtle taupes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtH9RHGTySrmrtkwcO5rKGUe56dWUoLGHcR8W4ImfdZZxwYRc_auRR1AMZSEkko5bhdR3Xt2nskaLmct4awzsnoHQxy2x9DeRp6FJJMXOcYpFUm3cIMSqLQv0BtfbCZYCtpIx-XcU5qRZ0kj2cjtoszTvrYC5BylRgAagLOLZcqkrjEXNXGr9E-1lDS6ipXXYP6hSPErqyyvHOZntVG89jDUB9X0YPlTmAwRNyZW9RkwOoc9cdHSoj"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 max-w-screen-xl mx-auto px-bolt text-center flex flex-col items-center">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-weave leading-tight drop-shadow-md">
+                Your Home. Your Fabric. Your Design.
+            </h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface max-w-2xl mb-layer opacity-90">
+                Discover premium home textiles or create products exactly the way you want. Heritage craftsmanship meets modern lifestyle.
+            </p>
+<div class="flex flex-wrap justify-center gap-weave">
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-8 py-4 rounded hover:bg-primary-container transition-colors duration-300 ambient-shadow">
+                    Shop Collection
+                </button>
+<button class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-8 py-4 rounded hover:bg-secondary-fixed-dim transition-colors duration-300 ambient-shadow">
+                    Customize Your Product
+                </button>
+<button class="border border-on-primary text-on-primary font-label-sm text-label-sm px-8 py-4 rounded hover:bg-on-primary hover:text-primary transition-colors duration-300 backdrop-blur-sm bg-primary/10">
+                    Request Bulk Order
+                </button>
+</div>
+</div>
+</section>
+<!-- Featured Categories Bento Grid -->
+<section class="py-layer px-bolt max-w-screen-2xl mx-auto">
+<div class="text-center mb-layer">
+<h2 class="font-headline-md text-headline-md text-primary mb-thread">Curated Collections</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Elevate every room with our signature textiles.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-weave auto-rows-[300px]">
+<!-- Bedsheets (Large) -->
+<a class="group relative rounded-lg overflow-hidden md:col-span-2 md:row-span-2 hover-lift" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up, highly textured photograph of a neatly folded stack of premium bedsheets in serene, muted earth tones (sand, sage, soft white). The lighting is editorial and directional, highlighting the weave and thread count of the fabric. The aesthetic is minimal and luxurious, set against a very clean, light-mode background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa-dwBSbhsCfDb_bd95Kv1rRTVXaAkKDpY8ZGECHbX23De_hr0mhPP1G2gAk8tCr_enQTXxRyXnQ6lAHIcnlyMbAtLvAL4YfdzwoiFQN_OHwAjunb74lBReutKX-GcnJ_uqSIwobgpc6c_ONGAeYf75TBqXqeYXmvOp8itsE2uwp1TGboNrO2VCikK0rSTnQ48qda6D-FjIIQhsNLm_4zcsWYv7KokdMEkaQvHz9wHQTgcOvD3z1gs"/>
+<div class="absolute inset-0 scrim"></div>
+<div class="absolute bottom-0 left-0 p-fold w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-thread">Bedsheets</h3>
+<p class="font-body-md text-body-md text-inverse-on-surface opacity-80 transition-opacity duration-300 group-hover:opacity-100">Egyptian Cotton &amp; European Flax Linen</p>
+</div>
+</a>
+<!-- Cushions -->
+<a class="group relative rounded-lg overflow-hidden hover-lift" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A curated arrangement of three textured throw cushions on a light beige velvet sofa. The cushions feature varied textures like bouclé and heavy linen in sophisticated tones of charcoal, soft terracotta, and cream. Natural light creates soft depth. Minimalist editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKy-BZRIL77sEypSk9SIt_wI-8jIdjCLF18BBw0v-W_l4L4vuAUWV3KlhdCbU8ABHuS-fQVRQyACnlKRPsjPMfKzDUx4rHtmOCTzqBLvmkrOx2urwjIJcM2-TEJu-WeSJBfIMNNhlQGPDUo2-11IhRO2FetTEpcKo3UhI6ZZiaSEVn1NjR4KmkvXdI1RYtiMTOJ3Vq-sMu4Nt_9goVQp1Rpf-i5pcNS7JVEb0Picr8ptixOgFST7Np"/>
+<div class="absolute inset-0 scrim"></div>
+<div class="absolute bottom-0 left-0 p-fold w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Cushions</h3>
+</div>
+</a>
+<!-- Rugs -->
+<a class="group relative rounded-lg overflow-hidden md:row-span-2 hover-lift" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A top-down, high-fidelity shot of a handwoven wool rug featuring subtle geometric patterns in muted cream and charcoal grey. The texture of the wool is highly visible, conveying warmth and craftsmanship. Set against a pale, polished concrete floor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBft8JJS_5EJsHfkx9Ulj5ThCp4FhphaolsS97Xw6FKKxJvQGgaegRj-9k01MUPfdb6w5iFbJcKJVtFSN49vcKk14O7YQ15Ar549HiZEhPpi4Fm7-Zsdy0gEYjulzJ7y0R1evEfI-deyLXD3iTBpMJGo5ojl-5WS4WQqgtIuDu959qXpIyAIO7q1FIKnoc4XTLS1qWaxCTJ0IiGRdpEz6OtRqAp_JzLCN4aJR2YuLJcj2X42U6AGhpY"/>
+<div class="absolute inset-0 scrim"></div>
+<div class="absolute bottom-0 left-0 p-fold w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-thread">Rugs</h3>
+<p class="font-body-md text-body-md text-inverse-on-surface opacity-80">Handwoven Heritage</p>
+</div>
+</a>
+<!-- Curtains -->
+<a class="group relative rounded-lg overflow-hidden hover-lift" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up shot of elegant, heavy linen curtains gracefully draping and pooling slightly on a light hardwood floor. The sunlight filters through the fabric, highlighting its rich, organic texture in a soft taupe shade. The scene embodies quiet luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWezpZTr41Y8YlYE_BqXMTUcvTFvUp9C2iCZSFKd8I4K6w_fe0Cslv-NqeMOVNbsuKpqslTfnydwcHoFxdb-htiUO5W75_EhIIg4RnvQIx2968f3VUSpqi8ku67gOeapGn9PA5b30vFuG7JXSAMvaTFk-05oAgAGuL_7FwLoDR3fEyuSp_hj3CVXtPeoCX1LI5PZ9wpOXRqOm7OB6l-Psk5G2YUvkdp9P4klEgXi2OOdsEYEJBOy-J"/>
+<div class="absolute inset-0 scrim"></div>
+<div class="absolute bottom-0 left-0 p-fold w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Curtains</h3>
+</div>
+</a>
+</div>
+</section>
+<!-- Customization Section -->
+<section class="py-layer bg-surface-container-low border-y border-outline-variant/20 mt-bolt">
+<div class="max-w-screen-2xl mx-auto px-bolt flex flex-col md:flex-row items-center gap-layer">
+<div class="w-full md:w-1/2">
+<img class="rounded-lg ambient-shadow w-full h-[500px] object-cover" data-alt="An editorial still-life composition of fabric swatches, measuring tape, and a spool of high-quality thread on a large oak cutting table. The swatches are neatly arranged, showcasing different textures and subtle natural colors. A pair of premium tailor's scissors rests nearby. The lighting is bright, soft, and focused on the tactility of the materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuiuoWyVWD_oizlxn_rHHfFv5nFoBCz_vCXI3t9L3HOyOaFvvMUCqXJN3PF8SgA7FtJ1dQETnjLyT5fk6lZPH5lhl9LNOSOjgbVzkyNLqmJwQWJDZPCEEVG2biwif0y0_vIAVw1-NN1XiPFJzXbwHz9_2oMCUWnItnQ6zgyyB6s8guNx22IhyHPDoa2wTB0l5A5e07SmL1Sg2Vr0G9uDFQ4gZj41e-7iQbtYF1s04o4ACjRAIJOUn0"/>
+</div>
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-weave">The Customization Studio</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg-mobile text-primary mb-fold leading-tight">Make It Yours.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-layer max-w-lg">
+                    True luxury is bespoke. Select from our library of ethically sourced fabrics, specify your exact dimensions, and add personalized embroidery. Your vision, crafted by our artisans.
+                </p>
+<div class="space-y-weave mb-layer">
+<div class="flex items-center gap-weave">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">straighten</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary">Custom Dimensions</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Perfect fit for non-standard mattresses or unique window frames.</p>
+</div>
+</div>
+<div class="flex items-center gap-weave">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">texture</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary">Fabric Selection</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Choose from Percale, Sateen, European Flax, or Bamboo Silk.</p>
+</div>
+</div>
+<div class="flex items-center gap-weave">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">edit_square</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary">Monogramming</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Hand-finished embroidery in 12 distinct serif and script styles.</p>
+</div>
+</div>
+</div>
+<div>
+<button class="bg-secondary text-on-secondary font-label-sm text-label-sm px-8 py-4 rounded hover:bg-on-secondary-fixed-variant transition-colors duration-300 ambient-shadow inline-flex items-center gap-2">
+                        Start Customizing
+                        <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant/20 full-width mt-bolt">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-weave px-bolt py-layer max-w-screen-2xl mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-weave">
+<span class="font-display-lg text-headline-sm text-primary">Loom &amp; Luxe</span>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80 mt-2">
+                    © 2024 Loom &amp; Luxe. Handcrafted Heritage.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-fold justify-end items-center">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Fabric Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Size Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Care Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Bulk Orders</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Custom Quote</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">About Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-200 cursor-pointer" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>

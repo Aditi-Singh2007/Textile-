@@ -1,0 +1,17 @@
+{
+  "name": "loom-luxe-fullstack",
+  "version": "1.0.0",
+  "description": "Loom & Luxe Fullstack React (Vite) + Node.js Express + MongoDB Textile Website",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

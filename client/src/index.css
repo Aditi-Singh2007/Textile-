@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .ambient-shadow {
+    box-shadow: 0 10px 30px -10px rgba(24, 25, 25, 0.04);
+  }
+  
+  .hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px -10px rgba(24, 25, 25, 0.08);
+  }
+  
+  .scrim {
+    background: linear-gradient(to top, rgba(24, 25, 25, 0.6) 0%, rgba(24, 25, 25, 0) 100%);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #c4c7c7;
+    border-radius: 10px;
+  }
+  
+  .swatch-active {
+    outline: 2px solid #181919;
+    outline-offset: 2px;
+  }
+}
